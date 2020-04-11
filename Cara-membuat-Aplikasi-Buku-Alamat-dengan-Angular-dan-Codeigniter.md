@@ -17,7 +17,8 @@
 
 
 3. setelah selesai maka aka nada folder baru bernama buku-alamat. Masuk kedalam folder dengan cmd
-Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti gambar berikut
+Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti gambar berikut           
+
 ![image](https://user-images.githubusercontent.com/62318627/79035510-8f4ce880-7be9-11ea-9e04-9ce3ad8f90e7.png)
 
 
