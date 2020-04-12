@@ -468,6 +468,9 @@ Setelah iyu maka akan jadi folder yang berisikan file file berikut ini, lalu pin
 ![image](https://user-images.githubusercontent.com/62318627/79036119-28cac900-7bef-11ea-9ac1-701295b56bbc.png)
 
 ***
+### Beberapa Eror Yang Sempas Saya Dapati
+***
+
 apabila kalian kedapatan eror seperti gambar berikut, jangan panik, kalian hanya perlu hapus data.data.id, dan sisakan kaliamat data saja pada halaman tambah-alamat.componen.ts, lalu priksa bagian api.service.ts nya, pastikan sama dengan yang di modul                
 ![image](https://user-images.githubusercontent.com/62318627/79068828-f8208780-7cf3-11ea-89d7-8b564844d7fa.png)
 
