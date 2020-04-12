@@ -469,6 +469,10 @@ Setelah iyu maka akan jadi folder yang berisikan file file berikut ini, lalu pin
 ![image](https://user-images.githubusercontent.com/62318627/79036119-28cac900-7bef-11ea-9ac1-701295b56bbc.png)
 
 ***
+Apa bila kalian mendapati **eror failed to load resource the server responded with a status of 500**
+jangan panik, periksa kembali inputan ke database kalian, pastikan nama colom inputan sama dengan yang kalian inputkan, contohnya apabila di database tulisannya propinsi, maka kalian juga harus menginputkan propinsi.. 
+
+![image](https://user-images.githubusercontent.com/62318627/79068676-e7234680-7cf2-11ea-946c-e16ad5f8cbad.png)
 
 
 
