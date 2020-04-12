@@ -464,11 +464,11 @@ Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pa
 
 
 Perintah tersebut akan menciptakan folder dist pada proyek Angular.
-Setelah iyu maka akan jadi folder yang berisikan file file berikut ini, lalu pindah ke dalam file htdoc agasr bias di panggil dengan cara menuliskan perintah localhost/buku-alamat                                                              
+Setelah iyu maka akan jadi folder yang berisikan file file berikut ini, lalu pindah ke dalam file htdoc agasr bias di panggil dengan cara menuliskan perintah `localhost/buku-alamat`                                                             
 ![image](https://user-images.githubusercontent.com/62318627/79036119-28cac900-7bef-11ea-9ac1-701295b56bbc.png)
 
 ***
-### Beberapa Eror Yang Sempas Saya Dapati
+### Beberapa Eror Yang Sempat Saya Dapati
 ***
 
 apabila kalian kedapatan eror seperti gambar berikut, jangan panik, kalian hanya perlu hapus data.data.id, dan sisakan kaliamat data saja pada halaman tambah-alamat.componen.ts, lalu priksa bagian api.service.ts nya, pastikan sama dengan yang di modul                
