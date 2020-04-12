@@ -36,13 +36,12 @@ Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti 
 
 
 5. File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa file diantaranya:
-•	app-routing-module.ts untuk mengatur navigasi.
-•	app.component.css untuk membuat style desain user interface
-•	app.component.html untuk membuat desain user interface.
-•	app.component.spec.ts
-•	app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
-•	app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
-
+* app-routing-module.ts untuk mengatur navigasi.
+* app.component.css untuk membuat style desain user interface
+* app.component.html untuk membuat desain user interface.
+* app.component.spec.ts
+* app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
+* app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.                                                 
 ![image](https://user-images.githubusercontent.com/62318627/79035533-be635a00-7be9-11ea-9b0d-89ae01cf31e2.png)
 
 ***
@@ -90,7 +89,7 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 
 5. Selanjutnya Tambahkan button pada app.component.html didalam Toolbar   
-![image](https://user-images.githubusercontent.com/62318627/79035607-75f86c00-7bea-11ea-8e05-fa1cef2d1430.png)
+ ![image](https://user-images.githubusercontent.com/62318627/79035607-75f86c00-7bea-11ea-8e05-fa1cef2d1430.png)
 
 ***
 
@@ -125,10 +124,10 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 ***
 
 
-11. Selanjutnya Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut. 
+11. Selanjutnya Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
 ![image](https://user-images.githubusercontent.com/62318627/79035654-e8694c00-7bea-11ea-8c40-70e74817359d.png)
 
-Lalu tunggu sampai                
+  Lalu tunggu sampai                
 ![image](https://user-images.githubusercontent.com/62318627/79035661-fae38580-7bea-11ea-8667-0f79f57a275f.png)
 
 ***
@@ -230,7 +229,7 @@ Berikut ini caranya
 
 ***
 
-1. kita akan menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Setelah selesai download, maka Ekstrak dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.                    
+1. kita akan menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github `https://github.com/faridsurya/restapi_codeigniter3` . Setelah selesai download, maka Ekstrak dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.                               
 ![image](https://user-images.githubusercontent.com/62318627/79035808-04b9b880-7bec-11ea-9e1e-02e46d2f878b.png)
 
 ***
@@ -283,7 +282,7 @@ Langkah selanjutnya membuat database yang akan di tampilkan nanti, caranya sebag
 
 ***
 
-1. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat, dan table dengan nama alamat seperti gambar berikut, apabila sudah selesai maka insertkan script brikut INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (001, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');                          
+1. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat, dan table dengan nama alamat seperti gambar berikut, apabila sudah selesai maka insertkan script brikut `INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (001, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');`                         
 ![image](https://user-images.githubusercontent.com/62318627/79035886-b9ec7080-7bec-11ea-8cb5-d2b1f5ca0ff4.png)
 
 ***
@@ -469,10 +468,24 @@ Setelah iyu maka akan jadi folder yang berisikan file file berikut ini, lalu pin
 ![image](https://user-images.githubusercontent.com/62318627/79036119-28cac900-7bef-11ea-9ac1-701295b56bbc.png)
 
 ***
+apabila kalian kedapatan eror seperti gambar berikut, jangan panik, kalian hanya perlu hapus data.data.id, dan sisakan kaliamat data saja pada halaman tambah-alamat.componen.ts, lalu priksa bagian api.service.ts nya, pastikan sama dengan yang di modul                
+![image](https://user-images.githubusercontent.com/62318627/79068828-f8208780-7cf3-11ea-89d7-8b564844d7fa.png)
+
+
+***
 Apa bila kalian mendapati **eror failed to load resource the server responded with a status of 500**
 jangan panik, periksa kembali inputan ke database kalian, pastikan nama colom inputan sama dengan yang kalian inputkan, contohnya apabila di database tulisannya propinsi, maka kalian juga harus menginputkan propinsi.. 
 
 ![image](https://user-images.githubusercontent.com/62318627/79068676-e7234680-7cf2-11ea-946c-e16ad5f8cbad.png)
+
+
+***
+apabila menemui eror saat localhost di inspect, dan kedapatan status code 405 No allowd seperti gambar ini
+
+![image](https://user-images.githubusercontent.com/62318627/79069176-5f3f3b80-7cf6-11ea-9a13-19ed96a297eb.png)
+
+maka cara memperbaikinya dengan cara buka Api.php lalu pada bagian header di ubah `header("Access-Control-Allow-Origin: *"); ` lalu refresh browser anda maka statusnya akan berubah menjadi OK
+
 
 
 
